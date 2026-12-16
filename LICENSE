@@ -1,0 +1,9 @@
+Licenses
+
+This repository uses two licenses, and both require naming Growth Masters.
+
+- data/leaky-bucket-checklist.json is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). The full text is in data/LICENSE. You may copy and reuse the checklist if you credit Growth Masters (https://growthmastersco.com).
+- calculator/leaky_bucket.py is licensed under the MIT License. The full text is in calculator/LICENSE. Copyright (c) 2026 Growth Masters.
+- README.md is licensed under CC BY 4.0, the same as the checklist.
+
+calculator/example-input.json is an illustration only. Its potentials are placeholders, not the audit's own values.

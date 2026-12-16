@@ -1,0 +1,330 @@
+{
+  "name": "Leaky Bucket Audit checklist",
+  "source": "https://growthmastersco.com/audit",
+  "publisher": "Growth Masters (https://growthmastersco.com)",
+  "note": "Questions, answer options and recommended fixes as shown in the free Leaky Bucket Audit. Scoring potentials per question are not included.",
+  "items": [
+    {
+      "id": 1,
+      "stage": "Traffic and ads",
+      "multiplier": "traffic",
+      "item": "Acquisition channels",
+      "question": "How many acquisition channels bring leads on a regular basis?",
+      "answers_worst_to_best": [
+        "1",
+        "2",
+        "3",
+        "4 or more"
+      ],
+      "recommended_fix": "Add a second channel so you do not depend on a single source of leads."
+    },
+    {
+      "id": 2,
+      "stage": "Traffic and ads",
+      "multiplier": "traffic",
+      "item": "Number of creatives",
+      "question": "How many ad creatives run at the same time?",
+      "answers_worst_to_best": [
+        "0-1",
+        "2-3",
+        "4-6",
+        "7 or more"
+      ],
+      "recommended_fix": "Run 5-6 different creatives at once so the ads can find what actually works."
+    },
+    {
+      "id": 3,
+      "stage": "Traffic and ads",
+      "multiplier": "traffic",
+      "item": "Creative refresh",
+      "question": "How often do you refresh ad creatives?",
+      "answers_worst_to_best": [
+        "Never",
+        "Twice a year",
+        "Quarterly",
+        "Monthly"
+      ],
+      "recommended_fix": "Refresh creatives every month, before the audience gets used to them."
+    },
+    {
+      "id": 4,
+      "stage": "Traffic and ads",
+      "multiplier": "traffic",
+      "item": "Ad copy tests",
+      "question": "Have you tested different ad copy?",
+      "answers_worst_to_best": [
+        "No",
+        "A couple of times",
+        "Regularly"
+      ],
+      "recommended_fix": "Run two headlines against the same audience and keep the winner."
+    },
+    {
+      "id": 5,
+      "stage": "Traffic and ads",
+      "multiplier": "traffic",
+      "item": "Retargeting",
+      "question": "Is retargeting running for people who visited the site?",
+      "answers_worst_to_best": [
+        "No",
+        "Partly",
+        "Yes, by segment"
+      ],
+      "recommended_fix": "Turn on retargeting so visitors who did not leave a request see a reminder."
+    },
+    {
+      "id": 6,
+      "stage": "Website",
+      "multiplier": "site conversion",
+      "item": "Speed and mobile",
+      "question": "Does the site load fast and work well on a phone?",
+      "answers_worst_to_best": [
+        "Never checked",
+        "So-so",
+        "Yes, tested"
+      ],
+      "recommended_fix": "Check the site on a phone and in PageSpeed, then cut heavy images and extra scripts."
+    },
+    {
+      "id": 7,
+      "stage": "Website",
+      "multiplier": "site conversion",
+      "item": "Offer above the fold",
+      "question": "Is it clear above the fold what you offer and to whom?",
+      "answers_worst_to_best": [
+        "No",
+        "Partly",
+        "Yes"
+      ],
+      "recommended_fix": "Rewrite the first screen: what you do, who it is for and what to do next."
+    },
+    {
+      "id": 8,
+      "stage": "Website",
+      "multiplier": "site conversion",
+      "item": "Website A/B tests",
+      "question": "Do you run A/B tests on the site (headline, button, form)?",
+      "answers_worst_to_best": [
+        "Never",
+        "Once or twice",
+        "Regularly"
+      ],
+      "recommended_fix": "Start with a homepage headline test, it is the simplest first experiment."
+    },
+    {
+      "id": 9,
+      "stage": "Website",
+      "multiplier": "site conversion",
+      "item": "Form and CTA buttons",
+      "question": "Is it easy to leave a request: short form, visible buttons?",
+      "answers_worst_to_best": [
+        "No",
+        "Partly",
+        "Yes"
+      ],
+      "recommended_fix": "Cut the form to 2-3 fields and put a request button on every screen."
+    },
+    {
+      "id": 10,
+      "stage": "Leads and sales",
+      "multiplier": "lead-to-sale close rate",
+      "item": "Lead response time",
+      "question": "How fast do you respond to a new lead?",
+      "answers_worst_to_best": [
+        "Over a day",
+        "Within a day",
+        "Within an hour",
+        "Under 15 min"
+      ],
+      "recommended_fix": "Set up instant lead alerts and reply within 15 minutes."
+    },
+    {
+      "id": 11,
+      "stage": "Leads and sales",
+      "multiplier": "lead-to-sale close rate",
+      "item": "CRM",
+      "question": "Are leads stored in a CRM?",
+      "answers_worst_to_best": [
+        "No",
+        "In a sheet",
+        "Partly",
+        "Yes, all"
+      ],
+      "recommended_fix": "Set up a CRM and log every lead so none gets lost."
+    },
+    {
+      "id": 12,
+      "stage": "Leads and sales",
+      "multiplier": "lead-to-sale close rate",
+      "item": "Lead follow-up",
+      "question": "Is there a follow-up sequence for people who did not buy right away?",
+      "answers_worst_to_best": [
+        "No",
+        "One touch",
+        "2-3 touches",
+        "Full sequence"
+      ],
+      "recommended_fix": "Add 3-4 touches over two weeks: a call, a message, an email with something useful."
+    },
+    {
+      "id": 13,
+      "stage": "Leads and sales",
+      "multiplier": "lead-to-sale close rate",
+      "item": "Source of every lead",
+      "question": "Can you see which ad each lead and call came from?",
+      "answers_worst_to_best": [
+        "No",
+        "Partly",
+        "Yes, every one"
+      ],
+      "recommended_fix": "Add call tracking and UTM tags to forms so every lead has a known source."
+    },
+    {
+      "id": 14,
+      "stage": "Average order",
+      "multiplier": "average order",
+      "item": "Upsell at purchase",
+      "question": "Do you offer a more expensive version or an extended package at purchase?",
+      "answers_worst_to_best": [
+        "No",
+        "Sometimes",
+        "Often",
+        "Always"
+      ],
+      "recommended_fix": "Offer a more expensive version or an extended package at the moment of purchase."
+    },
+    {
+      "id": 15,
+      "stage": "Average order",
+      "multiplier": "average order",
+      "item": "Cross-sells and bundles",
+      "question": "Do you offer related products, services or bundles?",
+      "answers_worst_to_best": [
+        "No",
+        "Sometimes",
+        "Have bundles",
+        "Systematically"
+      ],
+      "recommended_fix": "Build one or two bundles of related services and offer them with the main purchase."
+    },
+    {
+      "id": 16,
+      "stage": "Average order",
+      "multiplier": "average order",
+      "item": "Price tiers",
+      "question": "Do you have several price tiers (basic, middle, premium)?",
+      "answers_worst_to_best": [
+        "One option",
+        "Two options",
+        "Three tiers"
+      ],
+      "recommended_fix": "Create three tiers and show the premium one as an anchor so the middle one looks like a good deal."
+    },
+    {
+      "id": 17,
+      "stage": "Average order",
+      "multiplier": "lead-to-sale close rate",
+      "item": "Downsell after a no",
+      "question": "Do you offer a cheaper option, installments or a trial to people who declined?",
+      "answers_worst_to_best": [
+        "No",
+        "Sometimes",
+        "Often",
+        "By script"
+      ],
+      "recommended_fix": "Offer people who declined the main offer a cheaper option, installments or a trial."
+    },
+    {
+      "id": 18,
+      "stage": "Retention",
+      "multiplier": "repeat purchases",
+      "item": "Customer base and mailings",
+      "question": "Do you have a customer base (email, WhatsApp) and actually use it?",
+      "answers_worst_to_best": [
+        "No base",
+        "Have it, unused",
+        "Occasionally",
+        "Regularly"
+      ],
+      "recommended_fix": "Put contacts in one list and send something useful or a good offer every two weeks."
+    },
+    {
+      "id": 19,
+      "stage": "Retention",
+      "multiplier": "repeat purchases",
+      "item": "Repeat sales offers",
+      "question": "Do you have offers aimed at repeat purchases?",
+      "answers_worst_to_best": [
+        "No",
+        "Sometimes",
+        "Always on"
+      ],
+      "recommended_fix": "Create a repeat offer: a subscription, an upsell or a reminder N days after purchase."
+    },
+    {
+      "id": 20,
+      "stage": "Retention",
+      "multiplier": "repeat purchases",
+      "item": "Reviews and referrals",
+      "question": "Do you collect reviews and referrals from customers?",
+      "answers_worst_to_best": [
+        "No",
+        "Ad hoc",
+        "Systematically"
+      ],
+      "recommended_fix": "Ask for a review 3-5 days after purchase and give a bonus for referrals."
+    },
+    {
+      "id": 21,
+      "stage": "Analytics",
+      "multiplier": "efficiency",
+      "item": "Pixels and goals",
+      "question": "Are goals, pixels and conversions set up (Meta, Google, server events)?",
+      "answers_worst_to_best": [
+        "No",
+        "Partly",
+        "All key events"
+      ],
+      "recommended_fix": "Set up goals and server events so ad platforms learn from leads, not clicks."
+    },
+    {
+      "id": 22,
+      "stage": "Analytics",
+      "multiplier": "efficiency",
+      "item": "CAC",
+      "question": "Do you know your customer acquisition cost (CAC)?",
+      "answers_worst_to_best": [
+        "No",
+        "Roughly",
+        "Yes, by channel"
+      ],
+      "recommended_fix": "Divide monthly marketing and sales spend by the number of new customers."
+    },
+    {
+      "id": 23,
+      "stage": "Analytics",
+      "multiplier": "efficiency",
+      "item": "LTV",
+      "question": "Do you know how much a customer brings over time (LTV)?",
+      "answers_worst_to_best": [
+        "No",
+        "Roughly",
+        "Yes, by segment"
+      ],
+      "recommended_fix": "Calculate revenue per customer over one and two years to see what a lead is worth."
+    },
+    {
+      "id": 24,
+      "stage": "Analytics",
+      "multiplier": "efficiency",
+      "item": "ROMI by channel",
+      "question": "Do you track marketing payback (ROMI) per channel?",
+      "answers_worst_to_best": [
+        "No",
+        "Quarterly",
+        "Monthly"
+      ],
+      "recommended_fix": "Compare spend and revenue per channel monthly and cut what does not pay back."
+    }
+  ]
+}

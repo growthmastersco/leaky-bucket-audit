@@ -1,0 +1,11 @@
+{
+  "_comment": "Example only. Potentials here are placeholders chosen for illustration, not the audit's own values.",
+  "current_monthly_revenue": 30000,
+  "items": [
+    {"multiplier": "site conversion", "potential": 0.30, "gap": 1.0},
+    {"multiplier": "site conversion", "potential": 0.20, "gap": 0.5},
+    {"multiplier": "lead-to-sale close rate", "potential": 0.40, "gap": 0.66},
+    {"multiplier": "repeat purchases", "potential": 0.25, "gap": 1.0},
+    {"multiplier": "traffic", "potential": 0.20, "gap": 0.5}
+  ]
+}
